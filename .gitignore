@@ -1,0 +1,12 @@
+bin/
+obj/
+build-check/
+.vs/
+.vscode/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+myApp/App_Data/*
+!myApp/App_Data/.gitkeep
